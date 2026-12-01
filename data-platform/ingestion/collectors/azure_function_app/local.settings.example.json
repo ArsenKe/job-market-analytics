@@ -1,0 +1,19 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "REPLACE_WITH_AZURE_STORAGE_CONNECTION_STRING",
+    "AZURE_STORAGE_CONNECTION_STRING": "REPLACE_WITH_AZURE_STORAGE_CONNECTION_STRING",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "STORAGE_ACCOUNT_NAME": "REPLACE_WITH_STORAGE_ACCOUNT_NAME",
+    "RAW_CONTAINER_NAME": "raw",
+    "APIFY_TOKEN": "REPLACE_WITH_APIFY_TOKEN",
+    "APIFY_DATASET_ID": "",
+    "LINKEDIN_JOB_TITLES": "IT Support,Helpdesk,Systemadministrator,IT Administrator,IT Consultant,Wirtschaftsinformatiker,Business Analyst,Requirements Engineer,Product Owner,Projektmanager IT,SAP Consultant,Data Analyst,BI Entwickler,Business Intelligence Analyst,Data Engineer,Data Scientist,Machine Learning Engineer,Software Engineer,DevOps Engineer,Cloud Engineer",
+    "LINKEDIN_LOCATIONS": "Vienna,Graz,Linz,Salzburg,Innsbruck,Klagenfurt,Dornbirn,St. Pölten,Wels,Hagenberg im Mühlkreis,Villach,Wiener Neustadt",
+    "LINKEDIN_MAX_ITEMS": "5",
+    "AMS_JOBS_URL": "",
+    "STATISTIK_POPULATION_URL": "",
+    "STATISTIK_IT_EMPLOYMENT_URL": "",
+    "STATISTIK_INCOME_URL": ""
+  }
+}

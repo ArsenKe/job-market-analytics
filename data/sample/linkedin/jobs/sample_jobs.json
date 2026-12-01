@@ -1,0 +1,58 @@
+{
+  "source": "linkedin",
+  "fetched_at": "2025-01-01T00:00:00+00:00",
+  "count": 3,
+  "jobs": [
+    {
+      "id": "sample-001",
+      "title": "Junior Data Engineer",
+      "linkedinUrl": "https://example.invalid/jobs/sample-001",
+      "postedDate": "2025-01-01T08:00:00.000Z",
+      "descriptionText": "Build data pipelines with Python, SQL, Spark, and Azure.",
+      "location": {
+        "linkedinText": "Vienna, Vienna, Austria",
+        "parsed": {"countryCode": "AT", "state": "Vienna", "city": "Vienna"}
+      },
+      "company": {"name": "Example Analytics"},
+      "employmentType": "full_time",
+      "workplaceType": "",
+      "workRemoteAllowed": false,
+      "industries": "IT Services",
+      "applicants": 12
+    },
+    {
+      "id": "sample-002",
+      "title": "Remote Data Analyst",
+      "linkedinUrl": "https://example.invalid/jobs/sample-002",
+      "postedDate": "2025-01-02T08:00:00.000Z",
+      "descriptionText": "Analyze datasets using Python, SQL, Power BI, and Git.",
+      "location": {
+        "linkedinText": "Austria",
+        "parsed": {"countryCode": "AT", "state": null, "city": null}
+      },
+      "company": {"name": "Example Research"},
+      "employmentType": "full_time",
+      "workplaceType": "remote",
+      "workRemoteAllowed": true,
+      "industries": "Research",
+      "applicants": 30
+    },
+    {
+      "id": "sample-003",
+      "title": "Cloud Platform Engineer",
+      "linkedinUrl": "https://example.invalid/jobs/sample-003",
+      "postedDate": "2025-01-03T08:00:00.000Z",
+      "descriptionText": "Automate infrastructure with Terraform, Docker, Kubernetes, and Azure.",
+      "location": {
+        "linkedinText": "Graz, Styria, Austria",
+        "parsed": {"countryCode": "AT", "state": "Styria", "city": "Graz"}
+      },
+      "company": {"name": "Example Systems"},
+      "employmentType": "full_time",
+      "workplaceType": "",
+      "workRemoteAllowed": false,
+      "industries": "Software",
+      "applicants": 5
+    }
+  ]
+}
